@@ -1698,60 +1698,7 @@
   </footer>
 
 
-  <script>
-
-    /* Scroll Progress */
-
-    window.addEventListener("scroll", () => {
-
-      const scrollTop = window.scrollY;
-
-      const documentHeight =
-        document.documentElement.scrollHeight -
-        document.documentElement.clientHeight;
-
-      const progress =
-        (scrollTop / documentHeight) * 100;
-
-      document.getElementById("progress").style.width =
-        progress + "%";
-
-    });
-
-
-    /* Reveal Animation */
-
-    const revealElements =
-      document.querySelectorAll(".reveal");
-
-    const observer =
-      new IntersectionObserver(
-        (entries) => {
-
-          entries.forEach((entry) => {
-
-            if (entry.isIntersecting) {
-
-              entry.target.classList.add("show");
-
-              observer.unobserve(entry.target);
-
-            }
-
-          });
-
-        },
-        {
-          threshold: 0.12
-        }
-      );
-
-
-    revealElements.forEach((element) => {
-      observer.observe(element);
-    });
-
-  </script>
+  <script src="script.js" defer></script>
 
 </body>
 </html>
