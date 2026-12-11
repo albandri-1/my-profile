@@ -1,0 +1,12 @@
+/* Additional responsive and accessibility refinements */
+:focus-visible { outline: 2px solid var(--blue-soft); outline-offset: 4px; }
+@media (max-width: 760px) {
+  nav { justify-content: flex-start; overflow-x: auto; }
+  .nav-links { justify-content: flex-start; gap: 18px; padding: 0 5%; white-space: nowrap; }
+  .hero { min-height: auto; }
+  .hero-content { padding: 76px 0; }
+  .contact-info { grid-template-columns: 1fr !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
